@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "grantlink": { "type": "http", "url": "https://grantlink.app/mcp" }
+  }
+}
