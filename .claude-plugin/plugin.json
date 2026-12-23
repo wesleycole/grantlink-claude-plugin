@@ -1,7 +1,7 @@
 {
   "name": "grantlink",
   "displayName": "GrantLink",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Compare grant budgets with spending synced from QuickBooks, check reporting deadlines, and draft funder updates from GrantLink records.",
   "author": { "name": "GrantLink", "url": "https://grantlink.app" },
   "homepage": "https://grantlink.app",
