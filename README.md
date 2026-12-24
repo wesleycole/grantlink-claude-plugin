@@ -24,6 +24,6 @@ The plugin contains three read-only skills and a connection to `https://grantlin
 
 GrantLink uses Clerk for sign-in. GrantLink records usage in PostHog, including user and organization identifiers, tool names, and whether calls succeeded. GrantLink removes tool parameters and results from these analytics events.
 
-The server also lists two tools to preview and apply changes to how GrantLink matches expenses to QuickBooks records. Both tools are currently disabled on the live server. None of the three skills uses them. They do not change QuickBooks or move money.
+The server also lists tools that can set up grants or propose and apply changes in GrantLink. None of the three skills uses them.
 
 See GrantLink's [privacy policy](https://grantlink.app/privacy) for data use and retention, [terms](https://grantlink.app/terms), and [support](https://grantlink.app/contact).
